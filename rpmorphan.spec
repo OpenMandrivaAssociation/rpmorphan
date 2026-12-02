@@ -1,6 +1,6 @@
 Name:           rpmorphan
 Version:        1.19
-Release:        2
+Release:        3
 Summary:        Find orphaned RPM packages
 Group:          System/Configuration/Packaging
 License:        GPLv2+
