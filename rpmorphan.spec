@@ -12,6 +12,8 @@ Requires:       rpm
 Requires(post): rpm-helper
 BuildArch:      noarch
 
+BuildRequires:	make
+
 %description
 rpmorphan finds orphaned packages on your system. It determines
 which packages have no other packages depending on their installation,
